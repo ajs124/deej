@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	regexp "github.com/GRbit/go-pcre"
+	regexp "github.com/GRbit/go-pcre/v2"
 
 	"github.com/jacobsa/go-serial/serial"
 	"go.uber.org/zap"

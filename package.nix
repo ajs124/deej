@@ -1,6 +1,6 @@
 { buildGoApplication
 , pkg-config
-, pcre
+, pcre2
 , buildType ? "release" }:
 
 buildGoApplication rec {
@@ -14,7 +14,7 @@ buildGoApplication rec {
   ];
 
   buildInputs = [
-    pcre
+    pcre2
   ];
 
   subPackages = [ "pkg/deej/cmd" ];

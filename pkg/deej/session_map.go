@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	regexp "github.com/GRbit/go-pcre"
+	regexp "github.com/GRbit/go-pcre/v2"
 
 	"github.com/omriharel/deej/pkg/deej/util"
 	"github.com/thoas/go-funk"

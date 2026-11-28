@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	fyne.io/systray v1.11.0
-	github.com/GRbit/go-pcre v1.0.1
+	github.com/GRbit/go-pcre/v2 v2.0.0
 	github.com/fsnotify/fsnotify v1.9.0
 	github.com/gen2brain/beeep v0.11.1
 	github.com/go-ole/go-ole v1.3.0
