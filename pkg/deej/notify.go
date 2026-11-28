@@ -57,6 +57,7 @@ func (tn *ToastNotifier) Notify(title string, message string) {
 	tn.logger.Infow("Sending toast notification", "title", title, "message", message)
 
 	// send the actual notification
+	beeep.AppName = "deej"
 	if err := beeep.Notify(title, message, appIconPath); err != nil {
 		tn.logger.Errorw("Failed to send toast notification", "error", err)
 	}
